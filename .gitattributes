@@ -1,0 +1,14 @@
+* text=auto
+
+*.cpp text
+*.c text
+*.h text
+*.hpp text
+*.lua text
+*.py text
+*.md text
+*.json text
+*.html text
+
+*.exe binary
+*.o binary

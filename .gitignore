@@ -1,0 +1,29 @@
+# ---- Build output / binary artifacts ----
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.dll
+*.depend
+*.layout
+*.wsuo
+*.temp
+
+# ---- IDE / editor ----
+.vs/
+*.cbTemp
+*.sln.docstates
+*.suo
+*.user
+
+# ---- Databases / caches ----
+*.db
+*.db-journal
+*.sqlite
+
+# ---- OS ----
+Thumbs.db
+desktop.ini
+.DS_Store

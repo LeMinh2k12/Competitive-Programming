@@ -1,0 +1,18 @@
+/**
+ *    author:  _LeMinhVoid_VnxD
+**/
+#include <bits/stdc++.h>
+
+using namespace std;
+
+int n;
+
+int main() {
+  ios::sync_with_stdio(false);
+  cin.tie(nullptr);
+  cin >> n;
+  int a[n];
+  for (auto &x : a) cin >> x;
+  cout << *min_element(a, a + n);
+  return 0;
+}

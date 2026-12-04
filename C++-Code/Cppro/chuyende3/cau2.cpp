@@ -1,0 +1,25 @@
+/**
+ *    author:  _LeMinhVoid_VnxD
+**/
+#include <bits/stdc++.h>
+
+using namespace std;
+
+int n;
+
+int main() {
+  ios::sync_with_stdio(false);
+  cin.tie(nullptr);
+  cin >> n;
+  set<int> st;
+  for (int i = 2; i * i <= n; i++)
+  {
+    if (n % i == 0)
+    {
+        st.insert(i);
+        st.insert(n / i);
+    }
+  }
+  cout << st.size();
+  return 0;
+}

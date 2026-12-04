@@ -1,0 +1,86 @@
+    Bài 1: (4 điểm) Tính loại bão?
+Diễn giải: Nhập vào tốc độ gió (đơn vị km/h) của một com bào ớ ba địa điểm khác nhau, tính tốc độ gió trung bình. Cho biết cơn bão đó thuộc loại nào sau đây:
+Nếu tốc độ gió trung bình dưới 89: Gió
+Nếu tốc độ gió trung bình từ 89 đến 183: Bão
+Nếu tốc độ gió trung bình trên 183 đến 220: Siêu bão
+Nếu tốc độ gió trung bình trên 220 đến 465: Siêu cuồng phong
+Nếu tốc độ gió trung bình >=466: Siêu bão hủy diệt
+Input: Ba số nguyên a, b, c trên một dòng, cách nhau bờ dấu cách cho biết tốc độ gió của ở 3 địa điểm khác nhau (0<a, b, c<500).
+Output: Tốc độ gió trung bình (một chữ số thập phân), dấu “-“, loại bão
+Ví dụ:
+
+Input	Output
+100 120 114	111.3-Bao
+189 178 195	187.3-Sieu bao
+Bài 2: (4 điểm) Tính trung bình cộng những số nguyên chia hết cho 2 và 3 từ m đến n?
+Diễn giải:
+Nhập vào hai số nguyên m và n (m<=n).
+Tính tổng các số nguyên chia hết cho 5 từ m đến n;
+Tính trung bình cộng các số nguyên chia hết cho 2 và 3 từ m đến n.
+Input: Hai số nguyên dương m và n (0<m, n<106), trên một dòng, cách nhau bởi dấu cách.
+Output:
+Số thứ nhất là tổng các số chia hết cho 5 từ m đến n, dấu cách, số thứ hai là trung bình cộng các số nguyên chia hết cho 2 và 3 từ m đến n.
+Làm tròn đến một chữ số thập phân.
+Nếu không có số nguyên nào chia hết cho 2 và 3 thì số thứ hai là “0.0”
+Ví dụ:
+
+Input	Output
+4 15	30 9.0
+2 11	15 6.0
+Bài 3: (4 điểm) Tìm số lớn nhất trong mảng và vị trí của nó?
+Diễn giải:
+
+Nhập vào một mảng a có n số nguyên: a0, a1, a2,…… an-1
+Tìm số lớn nhất trong mảng a và vị trí của số lớn nhất đó
+Input: Dòng một là số nguyên n (0<n<106), n dòng tiếp theo là n số nguyên có giá trị tuyệt đối không vượt quá 105.
+
+Output: Số lớn nhất và vị trí của nó trong mảng trên cùng một dòng, cách nhau bởi dấu cách
+
+Input	
+Output
+
+7	10 4
+9	
+6	
+3	
+8	
+10	
+7	
+-2	
+ 
+
+5	20 0
+20	
+7	
+6	
+8	
+0	
+Bài 4: (4 điểm) In các từ viết hoa trong xâu s
+Diễn giải: Nhập vào một xâu s. In các từ viết hoa trong xâu s
+
+Input: Xâu s trên một dòng, cỏ độ dài không vượt quá 105, chứa các ký tự là chữ cái, chữ số, ký hiệu và các dấu cách.
+
+Output: Các từ viết hoa trong xâu theo thứ tự xuất hiện, trên một dòng, cách nhau bởi dấu cách.
+
+ 
+
+Input	
+Output
+
+Toi hoc LAP TRINH Python tu nam 2024	LAP TRINH
+Thi HOC SINH GIOI mon Tin Hoc	HOC SINH GIOI
+Bài 5: (4 điểm) Tính trung bình cộng n số chính phương đầu tiên?
+Diễn giải:
+Nhập vào số nguyên dương n.
+Tính trung bình cộng của n số chính phương đầu tiên.
+Số nguyên n được gọi là số chính phương khi n>=0 và căn bậc 2 của n là một số nguyên.
+Ví dụ:
+n=9 là số chính phương, căn bậc 2 của 3 là 3
+n=15 không phải số chính phương vì căn bậc 2 của 5 là 3.872
+Số chính phương thứ nhất là 0
+Dãy số chính phương: 0, 1,4, 9, 16, 25, 36, 49,….
+Input: Một số nguyên n (0<n<103)
+Output: Trung bình cộng của n số chính phương đầu tiên, làm tròn đến 2 chữ số thập phân
+Input	Output
+4	3.50
+7	13.00

@@ -1,0 +1,16 @@
+{
+    "inOutFile.binaryDirectory": "bin",
+    "inOutFile.ioMode": "standard",
+    "code-runner.executorMap": {
+        "cpp": "set PATH=C:\\msys64\\ucrt64\\bin;%PATH% && cd /d $dirWithoutTrailingSlash && if not exist bin mkdir bin && g++ -O2 -std=c++17 \"$fileName\" -o \"bin\\$fileNameWithoutExt.exe\" && \".\\bin\\$fileNameWithoutExt.exe\"",
+        "c": "set PATH=C:\\msys64\\ucrt64\\bin;%PATH% && cd /d $dirWithoutTrailingSlash && if not exist bin mkdir bin && gcc -O2 \"$fileName\" -o \"bin\\$fileNameWithoutExt.exe\" && \".\\bin\\$fileNameWithoutExt.exe\"",
+        "python": "python -u \"$fileName\"",
+        "java": "cd /d $dirWithoutTrailingSlash && if not exist bin mkdir bin && javac -d bin \"$fileName\" && java -cp bin \"$fileNameWithoutExt\""
+    },
+    "code-runner.clearPreviousOutput": true,
+    "code-runner.saveFileBeforeRun": true,
+    "code-runner.runInTerminal": true,
+    "code-runner.preserveFocus": false,
+    "a-file-icon-vscode.arrowTheme": "triangle",
+    "a-file-icon-vscode.folderColor": "#939293"
+}
