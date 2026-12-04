@@ -5,7 +5,7 @@
 #pragma GCC optimize("O3,unroll-loops,Ofast")
 #pragma GCC target("avx2,bmi,bmi2,lzcnt,popcnt,fma,sse4.2")
 #pragma GCC optimize("inline,no-stack-protector")
-#define TASK "SQRNUM"
+#define TASK "QLNV"
 using namespace std;
 const int maxn = 1e7 + 5;
 
@@ -103,6 +103,7 @@ int main() {
     freopen(TASK ".inp", "r", stdin);
     freopen(TASK ".out", "w", stdout);
   }
+  pre();
   //cin >> tt;
   while (tt--) solve();
   return 0;
