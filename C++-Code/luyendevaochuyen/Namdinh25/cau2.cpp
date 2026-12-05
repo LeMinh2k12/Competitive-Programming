@@ -2,7 +2,7 @@
  *    author:  _LeMinhVoid_VnxD
 **/
 #include <bits/stdc++.h>
-
+#define TASK "KHACNHAU"
 using namespace std;
 
 bool check (int x)
@@ -23,6 +23,11 @@ vector<int> res;
 int main() {
   ios::sync_with_stdio(false);
   cin.tie(nullptr);
+  if (fopen(TASK ".inp", "r")) 
+  {
+    freopen(TASK ".inp", "r", stdin);
+    freopen(TASK ".out", "w", stdout);
+  }
   cin >> x >> n;
   for (int i = 1; i <= n; i++)
   {
