@@ -11,7 +11,7 @@ using namespace std;
 long long res;
 int tt = 1, n, l, r;
 
-vector<int> a (200005);
+vector<long long> a (200005, 0);
 
 void sub1()
 {
@@ -26,10 +26,9 @@ void sub2()
 {
   for (int i = 0; i < n; i++)
   {
-    int x = (l > a[i]) * ((l - a[i] + 1) / 2);
-    int y = (r - a[i]) / 2;
+    long long x = (l > a[i]) * ((l - a[i] + 1) / 2), y = (r - a[i]) / 2;
     if (x > y) continue;
-    auto it1 = lower_bound(a.begin() + i + 1, a.end(), x), it2 = upper_bound(a.begin() + i + 1, a.end(), y);
+    auto it1 = lower_bound(a.begin() + i + 1, a.begin() + n, x), it2 = upper_bound(a.begin() + i + 1, a.begin() + n, y);
     res += (it2 - it1);
   }
   cout << res;
@@ -52,7 +51,7 @@ int main() {
     freopen(TASK ".inp", "r", stdin);
     freopen(TASK ".out", "w", stdout);
   }
-  cin >> tt;
+  //cin >> tt;
   while (tt--) solve();
   return 0;
 }
