@@ -11,7 +11,7 @@ using namespace std;
 int tt = 1;
 long long l, r;
 
-long long calc(long long x)
+long long calc(long long x)   
 {
   return 45 * (x / 9) + ((x % 9) * ((x % 9) + 1)) / 2; // tính chu kì 9 tổng 1 chu kì là 45 ==> tính chu kì phép chia c++ giảm nên ph cộng bù
 }
