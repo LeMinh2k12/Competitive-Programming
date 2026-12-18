@@ -8,35 +8,34 @@
 #define TASK "TASK"
 using namespace std;
 
-int tt = 1, n, k, cnt, res;
+int tt = 1, n, k, l, r, res;
 
 void solve()
 {
   cin >> n >> k;
-  set<int> st;
-  cnt = res = 0;
+  res = 0;
+  l = 0;
   vector<int> a(n);
-  for (int i = 0; i < n; i++)
+  map<int, int> cnt;
+  for (int r = 0; r < n; r++)
   {
-    cin >> a[i];
-    st.insert(a[i]);
-    cnt++;
-    cout << st.size() << ' ';
-    if (st.size() > k)
+    cin >> a[r];
+    cnt[a[r]]++;
+    while (cnt.size() > k)
     {
-      res = max (res, cnt);
-      cnt = 1;
-      st.clear();
-      st.insert(a[i]);
+      cnt[a[l]]--;
+      if (!cnt[a[l]]) cnt.erase (a[l]);
+      l++;
     }
-  } 
-  cout << max (res, cnt) << '\n';
+    res = max (res, r - l + 1);
+  }
+  cout << res << '\n';
 }
 
 int main() {
   ios::sync_with_stdio(false);
   cin.tie(nullptr);
-  if (fopen(TASK ".inp", "r")) 
+  if (fopen(TASK ".inp", "r"))
   {
     freopen(TASK ".inp", "r", stdin);
     freopen(TASK ".out", "w", stdout);

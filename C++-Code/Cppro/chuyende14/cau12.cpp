@@ -4,16 +4,17 @@
 #include <bits/stdc++.h>
 
 using namespace std;
-const int maxn = 1e8;
+const int maxn = 1e7;
 
-vector<bool> p(maxn, 1);
-vector<int> f(maxn, 0);
+vector<bool> p(maxn + 5, 1);
+vector<int> f(maxn + 5, 0), pr;
 
-int t, l, r;
+int t, l, r, res;
 
 void solve ()
 {
     f[0] = f[1] = 0;
+    p[0] = p[1] = 0;
     for (int i = 2; i * i <= maxn; i++)
     {
         if (p[i])
@@ -24,7 +25,11 @@ void solve ()
     for (int i = 1; i <= maxn; i++)
     {
         f[i] = f[i - 1];
-        if (p[i]) f[i]++;
+        if (p[i]) 
+        {
+            f[i]++;
+            pr.push_back(i);
+        }
     }
 }
 
@@ -39,7 +44,20 @@ int main() {
   while (t--)
   {
     cin >> l >> r;
-    cout << f[r] - f[r - 1] << '\n';
+    if (r <= 1e7) cout << f[r] - f[l - 1] << '\n';
+    else
+    {
+        res = 0;
+        vector<bool> nt(r - l + 1, 1);
+        for (long long x : pr)
+        {
+            if (x * x > r) break;
+            for (long long i = max (x * x, ((l + x - 1) / x) * x); i <= r; i += x) nt[i - l] = 0;
+        }
+        if (l == 1) nt[0] = 0;
+        for (auto x : nt) res += x;
+        cout << res << '\n';
+    }
   }
   return 0;
 }

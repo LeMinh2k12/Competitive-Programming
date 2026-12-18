@@ -5,25 +5,42 @@
 #pragma GCC optimize("O3,unroll-loops,Ofast")
 #pragma GCC target("avx2,bmi,bmi2,lzcnt,popcnt,fma,sse4.2")
 #pragma GCC optimize("inline,no-stack-protector")
-#define TASK "DEMCP"
+#define TASK "TASK"
 using namespace std;
 
 int tt = 1;
-long long l, r;
-
-long long calc(long long n) 
-{
-  long long x = sqrtl(n);
-  while ((x + 1) * (x + 1) <= n) return x + 1;
-  while (x * x > n) return x - 1;
-}
+string s, num, k, res;
 
 void solve()
 {
-  cin >> l >> r;
-  cout << calc(r) - calc(l - 1) << '\n';
+  cin >> s;
+  s += ' ';
+  res = "";
+  for (int i = 0; i < s.size(); i++)
+  {
+    if (isdigit(s[i]))
+    {
+      num = "";
+      while (s[i] == '0') i++;
+      while (isdigit(s[i]))
+      {
+        num += s[i];
+        i++;
+      }
+      k = num;
+      reverse (k.begin(), k.end());
+      if (k == num)
+      {
+        if (k.size() > res.size()) res = k;
+        else if (k.size() == res.size()) res = max (res, k);
+      }
+    }
+  }
+  if (res.empty()) cout << -1;
+  else cout << res;
+  cout << '\n';
 }
-
+ 
 int main() {
   ios::sync_with_stdio(false);
   cin.tie(nullptr);
@@ -32,7 +49,7 @@ int main() {
     freopen(TASK ".inp", "r", stdin);
     freopen(TASK ".out", "w", stdout);
   }
-  //cin >> tt;
+  cin >> tt;
   while (tt--) solve();
   return 0;
 }
