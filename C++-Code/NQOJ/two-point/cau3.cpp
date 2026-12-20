@@ -14,10 +14,11 @@ string s, x, y;
 void solve()
 {
   cin >> s;
-  for (int i = 0; i < n; i++)
+  for (int i = 0; i < s.size(); i++)
   {
     x = s;
-    x[i] = x[s.size() - i - 1]; // try đổi thành ptu đối xứng
+    if (x[i] != x[s.size() - i - 1]) x[i] = x[s.size() - i - 1]; // try đổi thành ptu đối xứng
+    else x[i] = 'z';
     y = x;
     reverse(x.begin(), x.end());
     if (x == y)
