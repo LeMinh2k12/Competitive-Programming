@@ -12,8 +12,8 @@ int tt = 1;
 
 void solve()
 {
-  cout << "\"Code\" and 'Learn'\n";
-}
+  cout << "XIN CHAO!";
+} 
  
 int main() {
   ios::sync_with_stdio(false);
@@ -23,7 +23,7 @@ int main() {
     freopen(TASK ".inp", "r", stdin);
     freopen(TASK ".out", "w", stdout);
   }
-  //cin >> tt;
+  cin >> tt;
   while (tt--) solve();
   return 0;
 }

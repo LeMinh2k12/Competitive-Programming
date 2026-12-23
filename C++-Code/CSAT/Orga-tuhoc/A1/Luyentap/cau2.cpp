@@ -8,14 +8,13 @@
 #define TASK "TASK"
 using namespace std;
 
-int tt = 1, x, y, z;
-string a, b, c;
+strin s;
+int tt = 1;
 
 void solve()
 {
-
-  cin >> a >> b >> c >> x >> y >> z;
-  cout << "NAME: " << a << ' ' << b << ' ' << c << '\n' << "BIRTH: " << x << '/' << y << '/' << z << '\n';
+  cin >> s;
+  cout << s << '\n';
 }
  
 int main() {

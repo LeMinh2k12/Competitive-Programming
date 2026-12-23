@@ -9,12 +9,12 @@
 using namespace std;
 
 int tt = 1;
-string a, b, c;
+string a, b;
 
 void solve()
 {
-  cin >> a >> b >> c;
-  cout << c << " VND - " << a << ' ' << b << '\n';
+  cin >> a >> b;
+  cout << b << ' ' << a << '\n';
 }
  
 int main() {
@@ -25,8 +25,7 @@ int main() {
     freopen(TASK ".inp", "r", stdin);
     freopen(TASK ".out", "w", stdout);
   }
-  //cin >> tt;
-  tt = 2;
+  cin >> tt;
   while (tt--) solve();
   return 0;
 }
