@@ -8,11 +8,27 @@
 #define TASK "TASK"
 using namespace std;
 
-int tt = 1;
+long long sum;
+int tt = 1, n, res;
 
 void solve()
 {
-
+  cin >> n;
+  sum = 0;
+  res = 1;
+  vector<int> a (n);
+  map<int, int> cnt;
+  for (auto &x : a)
+  {
+    cin >> x;
+    sum += x;
+    cnt[x]++;
+  }
+  cout << sum << '\n';
+  for (auto [x, y] : cnt) res = max (res, y);
+  if (res == 1) cout << -1;
+  else cout << res;
+  cout << '\n';
 }
  
 int main() {
