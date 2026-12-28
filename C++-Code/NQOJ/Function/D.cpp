@@ -8,11 +8,23 @@
 #define TASK "TASK"
 using namespace std;
 
-int tt = 1;
+int tt = 1, n;
+
+int tongChuSo (int x)
+{
+  int sum = 0;
+  while (x)
+  {
+    sum += (x % 10);
+    x /= 10;
+  }
+  return sum;
+}
 
 void solve()
 {
-
+  cin >> n;
+  cout << n << ": " << tongChuSo (n) << '\n';
 }
  
 int main() {
