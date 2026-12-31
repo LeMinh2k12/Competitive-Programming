@@ -5,29 +5,24 @@
 #pragma GCC optimize("O3,unroll-loops,Ofast")
 #pragma GCC target("avx2,bmi,bmi2,lzcnt,popcnt,fma,sse4.2")
 #pragma GCC optimize("inline,no-stack-protector")
-#define TASK "TASK"
+#define TASK "CODE"
 using namespace std;
 
-long long res;
-int tt = 1, n, s;
+string s;
+int tt = 1, res, k;
 
 void solve()
 {
-  cin >> n >> s;
-  res = 1e18;
-  vector<int> a (n + 1);
-  vector<long long> f (n + 1, 0);
-  for (int i = 1; i <= n; i++)
+  cin >> s;
+  res = 0;
+  for (int i = 0; i < s.size(); i++)
   {
-    cin >> a[i];
-    f[i] = f[i - 1] + a[i];
-  }
-  //for (auto x : f) cout << x << ' ';
-  for (int i = 1; i <= n; i++)
-  {
-    auto it = lower_bound(f.begin() + i, f.end(), s + f[i - 1]) - f.begin();
-    //cout << i << ' ' << f[i] << ' ' << it << ' ' << f[it] << '\n';
-    if (it <= n) res = min (res, it - i + 1);
+    k = 0;
+    for (int j = i; j < s.size(); j++)
+    {
+      k = (k * 10 + s[j] - '0') % 291;
+      res += (!k);
+    }
   }
   cout << res << '\n';
 }
@@ -40,7 +35,7 @@ int main() {
     freopen(TASK ".inp", "r", stdin);
     freopen(TASK ".out", "w", stdout);
   }
-  cin >> tt;
+  //cin >> tt;
   while (tt--) solve();
   return 0;
 }
